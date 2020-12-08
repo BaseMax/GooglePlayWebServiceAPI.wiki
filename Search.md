@@ -23,6 +23,15 @@ $apps = $google->parseCategory($category);
 Returns an array of package names from the specified category. It's usually something around 25 entries – basically what Google Play shows on the corresponding category page.
 
 
+### Listing what Google considers "similar apps"
+```php
+$packageName = "com.bezapps.flowdiademo";
+$apps = $google->parseSimilar($packageName);
+```
+
+Returns an array of package names; usually around 5 entries. On error, it returns `["success"=>0, "message"=>"(what went wrong)"]`.
+
+
 ### Searching for apps by keywords
 ```php
 $query = 'sms backup';
