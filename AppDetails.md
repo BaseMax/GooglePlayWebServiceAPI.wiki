@@ -10,7 +10,7 @@ print_r($app);
 
 The output then would look like this:
 
-```
+```php
 Array
 (
     [packageName] => com.bezapps.flowdiademo
@@ -48,12 +48,13 @@ Array
     [ads] => 0
     [iap] => 0
     [success] => 1
+    [message] =>
 )
 ```
 
 Had you e.g. misspelled the package name, or specified an app not listed at Google Play, Results would look slightly different:
 
-```
+```php
 Array
 (
     [success] => 0
@@ -84,7 +85,8 @@ Most fields of the array should be rather self-explaining, so let's keep it shor
 * `size`: size of the APK file (if available)¹
 * `ads`: whether the app is known to contain/show ads (1) or not (0)
 * `iap`: whether the app is known to use in-app payment (1) or not (0)
-* `success`: if you've seen the previous details, this is `1` – data was successfully retrieved.
+* `success`: if you've seen the previous details, this is `1` – data was successfully retrieved. If retrieval failed, it is `0`, and `message` gives you details on what went wrong.
+* `message`: empty if `success==1`, but giving details on what went wrong otherwise.
 
 ### Obtaining language specific content
 The `parseApplication()` method knows of 2 additional, optional parameters: to specify the language, and the region/location. The first is applied to content (if translations are available), the latter to values like the price (including currency). Note that not all content is translated, as that would make scraping complicated.
