@@ -89,3 +89,21 @@ foreach($alphas as $alpha) {
   }
 }
 ```
+
+## Evaluating results
+Structure of results for search functions looks like this:
+
+```php
+Array
+(
+    [success] => 1
+    [message] => 
+    [data] => Array
+        (
+            [0] => de.rki.coronawarnapp
+            [1] => us.zoom.videomeetings
+            [2] => com.lidl.eci.lidlplus
+...
+```
+
+If an error occured, the `data` array will be empty, `success` will be set to `0`, and `message` will give you details on what possibly went wrong. If `success` is set to `1` and `data` is still empty, there are probably no results – and `message` will tell you exactly that. In al other cases, `message` will be there but empty.
