@@ -18,8 +18,10 @@ Array
     [developer] => BEZAPPS
     [category] => Productivity
     [type] => app
+    [summary] => Create professional quality Flowcharts, BPMN, Mind Maps, Network &amp; UML diagrams.
     [description] => Flowdia is an easy to use flow diagram tool that can be used to quickly create professional quality flowcharts, mind maps, BPMN, network and server layouts, Cisco network, Rack diagram, UML activity, business process
     [icon] => https://lh3.googleusercontent.com/Ad85EXrQ1CwPA7Nyf9j_jYtgD4V8Tk7AM9iLRF0lMTG6fRgakgemmYy547o9nDlt5SUU=s180
+    [featureGraphic] => https://play-lh.googleusercontent.com/0e4-k6ZowpO-3h_OKjBz51sBTquPj6idtx2RdZPSbMtVr0dCW7amf2AJVG2Twsztreg
     [images] => Array
         (
             [0] => https://lh3.googleusercontent.com/E-v927YsFTavPwOPoQlX3ghrgtwBDs2og-BlkR-uJVjln3zPZn42BQf66DUk3RgLjHQ=w720-h310
@@ -36,15 +38,15 @@ Array
             [11] => https://lh3.googleusercontent.com/pqbjnQHoHsYDYicHJgw0GzO-6B4wyc8Xn39zl9LyarNBQad4FBpz6GYJCfLFrEurkUo=w720-h310
         )
 
-    [updated] => May 24, 2020
-    [version] => 1.10.1
-    [require] => 4.4 and up
-    [install] => 500,000+
+    [lastUpdated] => May 24, 2020
+    [versionName] => 1.10.1
+    [minimumSDKVersion] => 4.4 and up
+    [installs] => 500,000+
     [age] => Everyone
+    [size] => Varies with device
     [rating] => 3.9
     [votes] => 1,820
     [price] => 0
-    [size] => Varies with device
     [ads] => 0
     [iap] => 0
     [success] => 1
@@ -74,14 +76,14 @@ Most fields of the array should be rather self-explaining, so let's keep it shor
 * `description`: a (hopefully) more detailed description of the app
 * `icon`: URL to the app's icon
 * `images`: an array of URLs to screenshots
-* `updated`: date of the last published version of this app
-* `version`: last published version of this app
-* `require`: minimal required Android version (if available)¹
-* `install`: raw install count (how often the app has been downloaded)
+* `lastUpdated`: date of the last published version of this app
+* `versionName`: last published version of this app
+* `minimumSDKVersion`: minimal required Android version (if available)¹
+* `installs`: raw install count (how often the app has been downloaded)
 * `age`: for what age group the app is suitable
+* `price`: 0 for „free“ apps – else a price including the currency, e.g. '$2.99'
 * `rating`: a (float) rating value (something between 0 and 5)
 * `votes`: how many users have rated this app
-* `price`: 0 for „free“ apps – else a price including the currency, e.g. '$2.99'
 * `size`: size of the APK file (if available)¹
 * `ads`: whether the app is known to contain/show ads (1) or not (0)
 * `iap`: whether the app is known to use in-app payment (1) or not (0)
